@@ -24,14 +24,14 @@ export interface Photo {
 
 export const content = {
   name: 'Vince Biró',
-  role: 'Head of Data & Product Platforms at GoWish',
+  role: 'Software engineer and engineering leader',
   location: 'Copenhagen',
   nav: {
     label: 'On this page',
     skip: 'Skip to content',
     items: [
       { id: 'intro', label: 'Intro' },
-      { id: 'outcomes', label: 'Outcomes' },
+      { id: 'work', label: 'Work' },
       { id: 'background', label: 'Background' },
       { id: 'focus', label: 'Focus' },
       { id: 'outside', label: 'Outside work' },
@@ -46,18 +46,18 @@ export const content = {
   },
   intro: {
     paragraphs: [
-      'Hi, I’m Vince. I’m a software engineer, and I lead two engineering teams. One runs a product catalogue and keeps billions of products current. The other runs the data platform a whole company works from.',
-      'I lead by writing decisions down, handing over ownership early, and staying close to both the code and the cost. I like systems that keep working as they grow, and teams that can run them without me.',
+      'Hi, I’m Vince. I’m a software engineer who leads engineering teams. I work on large data and product platforms, where the hard parts are scale, data quality and cost.',
+      'I lead by writing decisions down, handing over ownership early, and staying close to the code. I like systems that keep working as they grow, and teams that can run them without me.',
     ],
   },
   outcomes: {
-    title: 'Outcomes',
-    lead: 'The scale I work at, and what I’ve built there with my teams.',
+    title: 'Work',
+    lead: 'Things I’ve built with my teams, and the scale they run at.',
     items: [
       {
-        figure: '50k',
-        title: 'API requests a second at peak',
-        text: 'The production traffic I build for, spread over dozens of horizontally autoscaled microservices on Kubernetes.',
+        figure: '0 → 1',
+        title: 'A data platform, and the team that runs it',
+        text: 'I started the data engineering function, hired the engineers and set the direction. Every pipeline now runs on the platform, and other teams use it without needing us.',
       },
       {
         figure: '~1B',
@@ -70,14 +70,14 @@ export const content = {
         text: 'On a scraping platform my team rebuilt from scratch. It costs a quarter less to run and fails less often.',
       },
       {
-        figure: '0 → 1',
-        title: 'A data platform, and a team to run it',
-        text: 'I hired the engineers and set the direction. Every pipeline now runs on it, and other teams use it without needing us.',
-      },
-      {
         figure: '−90%',
         title: 'Cost of vector search',
-        text: 'I moved product search to a new vector search setup. It answers millions of searches a day in about 200 ms on average, at a tenth of the cost of the legacy one.',
+        text: 'I moved product search to a new setup. It answers millions of searches a day in about 200 ms on average, at a tenth of the old cost.',
+      },
+      {
+        figure: '50k',
+        title: 'API requests a second at peak',
+        text: 'The peak traffic I build for, spread over dozens of autoscaled microservices on Kubernetes.',
       },
       {
         figure: 'GDPR',
@@ -91,18 +91,17 @@ export const content = {
     title: 'Focus',
     lead: 'The problems I like working on.',
     items: [
-      'Scale: capacity plans, load tests and runbooks finished well before the traffic arrives.',
-      'Trustworthy data: every dataset easy to find, with a named owner, and every metric defined once.',
-      'Cost: knowing what each system costs to run, and bringing it down.',
+      'Scale. I like having a system ready before the traffic arrives: capacity planned, load tested, runbooks written.',
+      'Data people can trust. Every dataset easy to find and owned by someone, every metric defined once.',
+      'Cost. I want to know what each system costs to run, and then bring it down.',
     ],
   },
   background: {
     title: 'Background',
     paragraphs: [
-      'I joined GoWish as a senior software engineer and became technical lead of the e-commerce platform team a few months later. I then founded the company’s data engineering function, and today I lead both as Head of Data & Product Platforms.',
-      'Before that I spent two years at Wiredelta in Copenhagen, building e-commerce systems for Danish clients. I started out in Budapest: full-stack development at Zoosh, where I first mentored other engineers, project management at Technokrats on projects for the National Bank of Hungary, and an internship at Telekom.',
-      'I studied computer engineering at BME in Budapest and did my master’s in computer science at DTU, on the computer security line. My thesis, on secure and decentralised firmware updates for IoT devices, was published at IEEE Blockchain 2023.',
-      'I’m originally from Hungary and live in Copenhagen.',
+      'I’m from Hungary. I studied computer engineering at BME in Budapest and worked throughout: an internship at Telekom, freelance web development, project management on projects for the National Bank of Hungary, and full-stack development at Zoosh, where I first mentored other engineers.',
+      'I then moved to Copenhagen and did a master’s in computer science at DTU, on the computer security line. My thesis, on secure and decentralised firmware updates for IoT devices, was published at IEEE Blockchain 2023. Alongside my studies I spent two years at Wiredelta, building e-commerce systems for Danish clients.',
+      'Since then I’ve been at GoWish. I joined as a senior software engineer, became technical lead of the e-commerce platform team, and founded the data engineering function. Today I lead both as Head of Data & Product Platforms.',
     ],
     links: [
       {
@@ -120,9 +119,9 @@ export const content = {
   outside: {
     title: 'Outside work',
     paragraphs: [
-      'I hike a lot, mostly in the Alps and the Norwegian fjords. I also photograph the northern lights, and build models to predict when they’ll show up.',
-      'The gym is a big part of my week. I’m also a little obsessed with my VO₂ max, so I try to run and cycle as well.',
-      'To wind down I play chess (blitz and classical), the New York Times games and Counter-Strike, and I watch LaLiga.',
+      'I hike a lot, mostly in the Alps and the Norwegian fjords. I photograph the northern lights and build models to predict when they’ll show up.',
+      'The gym is a big part of my week, and I’m a little obsessed with my VO₂ max, so I run and cycle too.',
+      'To wind down I play chess, both blitz and classical, the New York Times games and Counter-Strike. I also watch LaLiga.',
     ],
     photo: {
       src: '/photos/ridge.jpg',
@@ -133,7 +132,7 @@ export const content = {
   },
   contact: {
     title: 'Contact',
-    text: 'Email is the best way to reach me.',
+    text: 'If you want to talk about any of this, email is the best way to reach me.',
   },
   footer: {
     note: 'No cookies. Visits are logged.',

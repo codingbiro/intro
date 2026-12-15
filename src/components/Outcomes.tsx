@@ -5,7 +5,7 @@ export default function Outcomes() {
   const { title, lead, items, note } = content.outcomes;
 
   return (
-    <Section id="outcomes" title={title} lead={lead}>
+    <Section id="work" title={title} lead={lead}>
       <ul className="outcomes">
         {items.map((item) => (
           <li key={item.title}>
